@@ -304,7 +304,7 @@ async function main() {
   let added;
   try {
     await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/learnpro_db', {
-      serverSelectionTimeoutMS: 2000,
+      serverSelectionTimeoutMS: 10000,
     });
     console.log('Seeding MongoDB...');
     added = await seedMongo();

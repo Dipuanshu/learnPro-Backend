@@ -38,7 +38,8 @@ const PORT = process.env.PORT || 4000;
 const UPLOAD_DIR = path.join(__dirname, 'uploads');
 
 // MongoDB Connection (optional — falls back to JSON file database)
-mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/learnpro_db')
+const mongoConnectPromise = mongoose
+  .connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/learnpro_db')
   .then(() => {
     console.log('✅ MongoDB Connected Successfully!');
   })
@@ -54,6 +55,22 @@ app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use('/uploads', express.static(UPLOAD_DIR));
+
+// Wait for the MongoDB connection on early requests (max 8s). Important on
+// Vercel: the filesystem there is read-only, so requests must not fall back
+// to the JSON file database just because the connection is still opening.
+app.use(async (_req, _res, next) => {
+  if (!isMongoConnectedNow() && process.env.MONGODB_URI) {
+    await Promise.race([
+      mongoConnectPromise,
+      new Promise((resolve) => setTimeout(resolve, 8000)),
+    ]);
+  }
+  next();
+});
+function isMongoConnectedNow() {
+  return mongoose.connection.readyState === 1;
+}
 
 // Files are received in memory, then sent to Cloudinary (or written to the
 // local uploads/ folder when Cloudinary is not configured).
