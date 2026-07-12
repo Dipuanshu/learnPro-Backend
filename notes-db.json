@@ -1,0 +1,596 @@
+{
+  "categories": [
+    {
+      "id": "cat-1775491802320-82649",
+      "name": "SSC",
+      "createdAt": "2026-04-06T16:10:02.320Z"
+    },
+    {
+      "id": "cat-1783784031459-89032",
+      "name": "Banking",
+      "createdAt": "2026-07-11T15:33:51.459Z"
+    },
+    {
+      "id": "cat-1783784031460-61782",
+      "name": "Railway",
+      "createdAt": "2026-07-11T15:33:51.460Z"
+    },
+    {
+      "id": "cat-1783784031460-54567",
+      "name": "UPSC",
+      "createdAt": "2026-07-11T15:33:51.460Z"
+    },
+    {
+      "id": "cat-1783784031460-12141",
+      "name": "State Exams",
+      "createdAt": "2026-07-11T15:33:51.460Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "course-1775491853831-99927",
+      "title": "Test Course",
+      "teacher": "Deepankar",
+      "categoryId": "cat-1775491802320-82649",
+      "categoryName": "SSC",
+      "imageUrl": "/uploads/1775491853745-IMG-20260401-WA0008.jpg",
+      "price": "Free",
+      "duration": "Self paced",
+      "modules": [
+        {
+          "id": "module-1775491863757-57605",
+          "name": "Test Module",
+          "chapters": [
+            {
+              "id": "chapter-1775492014963-35939",
+              "title": "Test chapter",
+              "pages": 0,
+              "createdAt": "2026-04-06T16:13:34.963Z"
+            }
+          ],
+          "createdAt": "2026-04-06T16:11:03.757Z"
+        }
+      ],
+      "createdAt": "2026-04-06T16:10:53.831Z"
+    },
+    {
+      "id": "course-1783784031460-79572",
+      "title": "SSC CGL Complete Batch",
+      "teacher": "Ravi Sir",
+      "description": "Complete preparation for SSC CGL — Maths, English, Reasoning and GK with chapter-wise PDF notes.",
+      "categoryId": "cat-1775491802320-82649",
+      "categoryName": "SSC",
+      "imageUrl": "https://picsum.photos/seed/ssc/400/250",
+      "price": "Free",
+      "duration": "6 months",
+      "modules": [
+        {
+          "id": "module-1783784031460-19912",
+          "name": "Quantitative Aptitude",
+          "chapters": [
+            {
+              "id": "chapter-1783784031461-23346",
+              "title": "Number System Basics",
+              "pages": 20,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            },
+            {
+              "id": "chapter-1783784031461-51474",
+              "title": "LCM and HCF",
+              "pages": 18,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            },
+            {
+              "id": "chapter-1783784031461-7450",
+              "title": "Percentages & Profit-Loss",
+              "pages": 15,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            }
+          ],
+          "createdAt": "2026-07-11T15:33:51.461Z"
+        },
+        {
+          "id": "module-1783784031461-15408",
+          "name": "English Language",
+          "chapters": [
+            {
+              "id": "chapter-1783784031461-8036",
+              "title": "Grammar Fundamentals",
+              "pages": 24,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            },
+            {
+              "id": "chapter-1783784031461-73340",
+              "title": "Vocabulary Building",
+              "pages": 15,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            }
+          ],
+          "createdAt": "2026-07-11T15:33:51.461Z"
+        }
+      ],
+      "createdAt": "2026-07-11T15:33:51.461Z"
+    },
+    {
+      "id": "course-1783784031461-97189",
+      "title": "Banking Foundation Course",
+      "teacher": "Priya Ma'am",
+      "description": "IBPS / SBI PO and Clerk foundation — quantitative aptitude, reasoning and banking awareness.",
+      "categoryId": "cat-1783784031459-89032",
+      "categoryName": "Banking",
+      "imageUrl": "https://picsum.photos/seed/banking/400/250",
+      "price": "₹499",
+      "duration": "4 months",
+      "modules": [
+        {
+          "id": "module-1783784031461-19801",
+          "name": "Banking Awareness",
+          "chapters": [
+            {
+              "id": "chapter-1783784031461-26261",
+              "title": "RBI and Monetary Policy",
+              "pages": 12,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            },
+            {
+              "id": "chapter-1783784031461-6229",
+              "title": "Types of Bank Accounts",
+              "pages": 10,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            }
+          ],
+          "createdAt": "2026-07-11T15:33:51.461Z"
+        },
+        {
+          "id": "module-1783784031461-59842",
+          "name": "Reasoning Ability",
+          "chapters": [
+            {
+              "id": "chapter-1783784031461-35840",
+              "title": "Seating Arrangement",
+              "pages": 16,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            },
+            {
+              "id": "chapter-1783784031461-17188",
+              "title": "Syllogisms",
+              "pages": 14,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            }
+          ],
+          "createdAt": "2026-07-11T15:33:51.461Z"
+        }
+      ],
+      "createdAt": "2026-07-11T15:33:51.461Z"
+    },
+    {
+      "id": "course-1783784031461-29946",
+      "title": "Railway NTPC Crash Course",
+      "teacher": "Amit Sir",
+      "description": "Fast-track RRB NTPC preparation with general science, maths and current affairs notes.",
+      "categoryId": "cat-1783784031460-61782",
+      "categoryName": "Railway",
+      "imageUrl": "https://picsum.photos/seed/railway/400/250",
+      "price": "₹299",
+      "duration": "2 months",
+      "modules": [
+        {
+          "id": "module-1783784031461-66451",
+          "name": "General Science",
+          "chapters": [
+            {
+              "id": "chapter-1783784031461-1180",
+              "title": "Physics Quick Notes",
+              "pages": 22,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            },
+            {
+              "id": "chapter-1783784031461-94451",
+              "title": "Chemistry Quick Notes",
+              "pages": 19,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            }
+          ],
+          "createdAt": "2026-07-11T15:33:51.461Z"
+        }
+      ],
+      "createdAt": "2026-07-11T15:33:51.461Z"
+    },
+    {
+      "id": "course-1783784031461-77233",
+      "title": "UKSSSC Patwari Batch",
+      "teacher": "Deepak Sir",
+      "description": "Uttarakhand Patwari / Lekhpal exam preparation with state GK and hill-area special notes.",
+      "categoryId": "cat-1783784031460-12141",
+      "categoryName": "State Exams",
+      "imageUrl": "https://picsum.photos/seed/uk/400/250",
+      "price": "Free",
+      "duration": "3 months",
+      "modules": [
+        {
+          "id": "module-1783784031461-54415",
+          "name": "Uttarakhand GK",
+          "chapters": [
+            {
+              "id": "chapter-1783784031461-66096",
+              "title": "History of Uttarakhand",
+              "pages": 18,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            },
+            {
+              "id": "chapter-1783784031461-58353",
+              "title": "Geography & Rivers",
+              "pages": 16,
+              "createdAt": "2026-07-11T15:33:51.461Z"
+            }
+          ],
+          "createdAt": "2026-07-11T15:33:51.461Z"
+        }
+      ],
+      "createdAt": "2026-07-11T15:33:51.461Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1775492035890-42378",
+      "courseId": "course-1775491853831-99927",
+      "moduleId": "module-1775491863757-57605",
+      "chapterId": "chapter-1775492014963-35939",
+      "chapter": "Test chapter",
+      "title": "First note",
+      "pdfUrl": "/uploads/1775492035850-Deepanker_s_CV%20(2).pdf",
+      "uploadedAt": "2026-04-06T16:13:55.890Z"
+    }
+  ],
+  "tests": [
+    {
+      "id": "test-1783784031461-92722",
+      "title": "SSC CGL — General Knowledge",
+      "type": "free",
+      "category": "SSC",
+      "icon": "📚",
+      "durationMinutes": 15,
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "id": "q-1783784031461-6691",
+          "question": "What is the capital of India?",
+          "options": [
+            "Delhi",
+            "Mumbai",
+            "Bangalore",
+            "Chennai"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "q-1783784031461-62392",
+          "question": "Which is the largest planet in our solar system?",
+          "options": [
+            "Earth",
+            "Mars",
+            "Jupiter",
+            "Saturn"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "q-1783784031461-27520",
+          "question": "Who was the first President of India?",
+          "options": [
+            "Jawaharlal Nehru",
+            "Rajendra Prasad",
+            "Lal Bahadur Shastri",
+            "Indira Gandhi"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "q-1783784031461-89993",
+          "question": "What is the chemical symbol for Gold?",
+          "options": [
+            "Go",
+            "Gd",
+            "Au",
+            "Ag"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "q-1783784031461-6978",
+          "question": "Which country is known as the Land of the Rising Sun?",
+          "options": [
+            "China",
+            "Japan",
+            "Thailand",
+            "South Korea"
+          ],
+          "correct": 1
+        }
+      ],
+      "courseId": "",
+      "createdAt": "2026-07-11T15:33:51.461Z"
+    },
+    {
+      "id": "test-1783784031461-71359",
+      "title": "Banking Aptitude Test",
+      "type": "free",
+      "category": "Banking",
+      "icon": "🏦",
+      "durationMinutes": 20,
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "q-1783784031461-25896",
+          "question": "What does RBI stand for?",
+          "options": [
+            "Reserve Bank of India",
+            "Royal Bank of India",
+            "Regional Bank of India",
+            "Rural Bank of India"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "q-1783784031461-32492",
+          "question": "Simple interest on ₹1000 at 10% per year for 2 years is:",
+          "options": [
+            "₹100",
+            "₹200",
+            "₹210",
+            "₹120"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "q-1783784031461-4791",
+          "question": "Which of these is NOT a public sector bank?",
+          "options": [
+            "SBI",
+            "PNB",
+            "HDFC Bank",
+            "Bank of Baroda"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "q-1783784031461-36262",
+          "question": "ATM stands for:",
+          "options": [
+            "Automated Teller Machine",
+            "Automatic Transaction Machine",
+            "Any Time Money",
+            "Auto Transfer Machine"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "q-1783784031461-89112",
+          "question": "The current repo rate is decided by:",
+          "options": [
+            "SEBI",
+            "RBI",
+            "Finance Ministry",
+            "NITI Aayog"
+          ],
+          "correct": 1
+        }
+      ],
+      "courseId": "",
+      "createdAt": "2026-07-11T15:33:51.461Z"
+    },
+    {
+      "id": "test-1783784031461-28050",
+      "title": "Railway GK — Rapid Fire",
+      "type": "free",
+      "category": "Railway",
+      "icon": "🚂",
+      "durationMinutes": 10,
+      "difficulty": "Easy",
+      "questions": [
+        {
+          "id": "q-1783784031461-80534",
+          "question": "The first railway line in India ran between:",
+          "options": [
+            "Delhi–Agra",
+            "Mumbai–Thane",
+            "Kolkata–Howrah",
+            "Chennai–Arakkonam"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "q-1783784031461-12194",
+          "question": "Indian Railways headquarters is in:",
+          "options": [
+            "Mumbai",
+            "Kolkata",
+            "New Delhi",
+            "Chennai"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "q-1783784031461-74842",
+          "question": "Speed of sound is fastest in:",
+          "options": [
+            "Air",
+            "Water",
+            "Steel",
+            "Vacuum"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "q-1783784031461-64228",
+          "question": "H2O is the chemical formula of:",
+          "options": [
+            "Oxygen",
+            "Hydrogen",
+            "Water",
+            "Salt"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "q-1783784031461-69392",
+          "question": "The national animal of India is:",
+          "options": [
+            "Lion",
+            "Tiger",
+            "Elephant",
+            "Peacock"
+          ],
+          "correct": 1
+        }
+      ],
+      "courseId": "",
+      "createdAt": "2026-07-11T15:33:51.461Z"
+    },
+    {
+      "id": "test-1783784031461-790",
+      "title": "Weekly Test — Week 1 (Maths Basics)",
+      "type": "weekly",
+      "category": "SSC",
+      "icon": "🧮",
+      "durationMinutes": 30,
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "q-1783784031461-94445",
+          "question": "LCM of 4 and 6 is:",
+          "options": [
+            "24",
+            "12",
+            "6",
+            "8"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "q-1783784031461-43689",
+          "question": "HCF of 12 and 18 is:",
+          "options": [
+            "3",
+            "9",
+            "6",
+            "12"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "q-1783784031461-58327",
+          "question": "25% of 200 is:",
+          "options": [
+            "25",
+            "75",
+            "100",
+            "50"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "q-1783784031461-77700",
+          "question": "If CP = ₹100 and SP = ₹120, profit % is:",
+          "options": [
+            "10%",
+            "20%",
+            "25%",
+            "15%"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "q-1783784031461-92010",
+          "question": "The smallest prime number is:",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "correct": 2
+        }
+      ],
+      "courseId": "",
+      "createdAt": "2026-07-11T15:33:51.461Z"
+    },
+    {
+      "id": "test-1783784031461-18315",
+      "title": "Weekly Test — Week 2 (English)",
+      "type": "weekly",
+      "category": "SSC",
+      "icon": "📖",
+      "durationMinutes": 30,
+      "difficulty": "Medium",
+      "questions": [
+        {
+          "id": "q-1783784031461-61300",
+          "question": "Choose the correct spelling:",
+          "options": [
+            "Recieve",
+            "Receive",
+            "Receeve",
+            "Riceive"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "q-1783784031461-28382",
+          "question": "Synonym of \"Happy\" is:",
+          "options": [
+            "Sad",
+            "Joyful",
+            "Angry",
+            "Tired"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "q-1783784031461-38909",
+          "question": "Antonym of \"Ancient\" is:",
+          "options": [
+            "Old",
+            "Historic",
+            "Modern",
+            "Aged"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "q-1783784031461-11028",
+          "question": "\"She ___ to school every day.\" Fill in the blank:",
+          "options": [
+            "go",
+            "goes",
+            "going",
+            "gone"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "q-1783784031461-45754",
+          "question": "Plural of \"Child\" is:",
+          "options": [
+            "Childs",
+            "Childes",
+            "Children",
+            "Childrens"
+          ],
+          "correct": 2
+        }
+      ],
+      "courseId": "",
+      "createdAt": "2026-07-11T15:33:51.461Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-1783785164340-55661",
+      "name": "J",
+      "email": "json1783785164315@t.com",
+      "passwordHash": "10552ccea57e5134d97a32418e5ede24:fdd5fdae3fc91aede2571cb50afef431403c4b98b6068c9f83d0658738745ed83c1e9642e3f1928ce9e2cd3465f04e5ee75e1bb66ca38311aa3b9228193be7b0",
+      "createdAt": "2026-07-11T15:52:44.417Z"
+    }
+  ]
+}
